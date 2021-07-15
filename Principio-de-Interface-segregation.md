@@ -24,4 +24,7 @@ El problema del diseño es la clase. En realidad, se utiliza para la mayoría de
 Este principio ocurre naturalmente cuando el espacio del problema comienza a descomponerse definiendo cuidadosamente los roles que forman parte del dominio. Nuestro trabajo como desarrollador es comprender este espacio y explorar estas abstracciones. Lo mejor es que la mayor parte del trabajo ya está hecho. La mayoría de estas abstracciones ya existen. Tenemos que prestarles toda la atención. Escuche con atención si tiene la suerte de contar con un experto en esta área, y tenga cuidado si tiene la suerte. Puede haber abstracciones que podamos utilizar para dar a los expertos en este campo algo sinónimo.
 ![jjj](https://4.bp.blogspot.com/--NhUE02Lh8I/W-y-EwJmKFI/AAAAAAAACRY/qMB4KU1OJhE51uUgX0ypGoo43nWi8pmQQCLcBGAs/s1600/Segregacion%2Bde%2Binterfaces%2B2.png)
 
+## Ejemplo:
+
+
 
