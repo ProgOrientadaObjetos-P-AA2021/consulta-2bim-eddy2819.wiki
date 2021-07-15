@@ -40,3 +40,7 @@ La declaración de una interfaz es similar a una clase, aunque emplea la palabra
 **} **
 
 ![ggg](https://programacion.net/cursos_descargas/new2java3/images/interfaces.gif)
+
+## Ejemplo:
+
+![ttt](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-eddy2819/blob/main/wiki_images/Captura%20de%20pantalla%20(19).png)
