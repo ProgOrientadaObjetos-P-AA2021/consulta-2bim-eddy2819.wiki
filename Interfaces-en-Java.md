@@ -39,3 +39,4 @@ La declaración de una interfaz es similar a una clase, aunque emplea la palabra
     **// Cuerpo de la interfaz ...**
 **} **
 
+![ggg](https://programacion.net/cursos_descargas/new2java3/images/interfaces.gif)
