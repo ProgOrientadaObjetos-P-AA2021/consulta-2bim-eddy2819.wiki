@@ -26,5 +26,6 @@ Este principio ocurre naturalmente cuando el espacio del problema comienza a des
 
 ## Ejemplo:
 
+![eee](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-eddy2819/blob/main/wiki_images/Captura%20de%20pantalla%20(17).png)
 
 
